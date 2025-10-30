@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/HTML.css">
+    <title>Le HTML</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html">accueil</a></li>
+                <li><a href="./apropos.html">à propos</a></li>
+                <li><a href="./contact.html">nous contacter</a></li>
+            </ul>
+            <br>
+            <ul>
+                <li> <a class="logomini" href="./HTML.html"><img src="./img/Art pixelisé du logo _HTML_.png"
+                            alt="HTML"></a></li>
+                <li> <a class="logomini" href="./CSS.html"><img src="./img/css.png" alt="CSS"></a></li>
+                <li><a class="logomini" href="./javascript.html"><img src="./img/js-2.png" alt="JS"></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <img id="HTML" src="./img/Art pixelisé du logo _HTML_.png" alt="HTML">
+            <h1>La Base</h1>
+            <article>
+                <div>
+                    <p>
+                        Le HTML (HyperText Markup Language) n'est pas un langage de programmation : <br> c'est
+                        un
+                        langage de balisage qui sert
+                        à mettre en page et structurer les pages web. <br> La première version a été inventée en
+                        1991 au tout début d'Internet par Tim Berners-Lee. <br> Le code HTML est interprété par
+                        les
+                        navigateurs web, comme Mozilla firefox,Chrome ou encore Edge.
+                    </p>
+                </div>
+                <div>
+                    <img id="logonav" src="./img/logonav.png" alt="logo des navigateurs">
+                </div>
+            </article>
+            <article>
+                <h2>
+                    Elements et structure
+                </h2>
+                <p>
+                    Un code HTML est structuré à l'aide d'éléments appelés balises, qui organisent le contenu
+                    d'une page web. Chaque document commence par la déclaration
+                    <strong>!DOCTYPE html</strong> suivie de la balise principale <strong>html</strong>.<br>
+                    les balises sont toujours entre un <strong>crochet ouvrant "&lt;" </strong> et un <strong>crochet
+                        fermant
+                        "./&gt;"</strong>.
+
+                    <br>
+                    <strong>Exemple:</strong>
+                    <br>
+                </p>
+                <div>
+                    <img src="./img/exbalise.png" alt="exemple de balise">
+                </div>
+                <p>
+                    Une balise <strong>head</strong>, qui contient les informations invisibles de la page (comme
+                    le
+                    titre, les liens vers
+                    les fichiers CSS ou les métadonnées) <br>
+                    Une balise <strong>body</strong>, qui regroupe tout le contenu visible (titres, paragraphes,
+                    images,
+                    liens, etc.). Ces éléments hiérarchisés permettent au navigateur de comprendre et
+                    d'afficher
+                    correctement
+                    la page web.
+                </p>
+                <br>
+                <h2>Utiliser les balises</h2>
+                <br>
+                <p>
+                    Les balises donnent des instructions au navigateur. Elles permettent de structurer
+                    une page et lui donner du sens. <br>
+                    Il existe deux sortes de balises, les fermantes <strong>(&lt;section&gt;) (&lt;section&gt;)
+                    </strong> et
+                    les
+                    orphelines ou autofermantes,
+                    ces dernières sont composées d'une seule balise <strong>(
+                        &lt;img/&gt;)</strong>
+                    <br>
+                    <strong>Exemple :</strong>
+                </p>
+                <div id="exopenclose">
+                    <img src="./img/exopenclose.png" alt="exemple balise ouverte et fermantes">
+                </div>
+
+            </article>
+            <article id="abo">
+                <h2>
+                    Pour le reste...
+                </h2>
+                <p>pour 5€99 seulement, devenez un professionnel en cliquant ici :</p>
+                <div>
+                    <a href="#"> <img id="dollar" src="./img/dollar.png" alt="money"></a>
+                </div>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p>
+            Informations proposées par l'école RI7 Aubagne,
+            page crée par HQH Loïc avec l'aide
+            de son formateur Albatard.
+        </p>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/contact.css">
+    <title>Nous contacter</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html">accueil</a></li>
+                <li><a href="./apropos.html">à propos</a></li>
+                <li><a href="./contact.html">nous contacter</a></li>
+            </ul>
+            <br>
+            <ul>
+                <li> <a class="logomini" href="./HTML.html"><img src="./img/Art pixelisé du logo _HTML_.png"
+                            alt="HTML"></a></li>
+                <li> <a class="logomini" href="./CSS.html"><img src="./img/css.png" alt="CSS"></a></li>
+                <li><a class="logomini" href="./javascript.html"><img src="./img/js-2.png" alt="JS"></a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form>
+            <section>
+                <div>
+                    <h2>Coordonnees</h2>
+                    <label for="name"><strong>nom</strong></label>
+                    <br>
+                    <input id="name" type="text">
+                    <br>
+                    <label for="firstname"><strong>prenom</strong></label>
+                    <br>
+                    <input id="firstname" type="text">
+                    <br>
+                    <label for="mail"><strong>mail</strong></label>
+                    <br>
+                    <input id="mail" type="text">
+                    <label for="motive"><b>Raison du contacte</b></label>
+                    <select id="motive">
+                        <option value="en apprendre plus sur l'offre premium">offre premium</option>
+                        <option value="demande information ecole">en savoir plus sur l'école</option>
+                    </select>
+                    <label for="comment">
+                        <br>
+                        <b>Commentaire</b></label>
+                    <br>
+                    <p>Décrivez votre demande:</p>
+                    <textarea name="comment" rows="20" cols="50" id="comment"></textarea>
+                </div>
+                <div>
+                    <img src="./img/question.png" alt="question">
+                </div>
+            </section>
+            <div class="center">
+                <button type="reset">effacer les données</button>
+                <button>envoyer la demande</button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <p>
+            Informations proposées par l’école RI7 Aubagne,
+            page crée par HQH Loïc avec l’aide
+            de son formateur Albatard.
+        </p>
+    </footer>
+</body>
